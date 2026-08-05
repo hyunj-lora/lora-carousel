@@ -36,16 +36,33 @@ templates/
 | 8 | 가치 전달 |
 | 9 | CTA |
 
-## PNG 생성
+## PNG 생성 (Puppeteer)
 
-빌더: [insta-carousel-builder](https://github.com/shdsjh123-cpu/insta-carousel-builder)
+레포에 생성기가 포함되어 있습니다. HTML → PNG(1080×1350) 변환, 비용 0원.
 
 ```bash
+npm install          # puppeteer 설치
+
 # templates/<세트>/ 를 output/<topic>/slides/ 로 복사
-node scripts/html-carousel-gen.js --topic <topic>
-node scripts/html-carousel-gen.js --topic <topic> --only 4   # 단일 재생성
-node scripts/quality-check.js --dir output/<topic>           # 9/9 검증
+mkdir -p output/my-topic/slides
+cp templates/AI-실습-스터디/*.html output/my-topic/slides/
+
+# 전체 생성
+node scripts/html-carousel-gen.js --topic my-topic
+
+# 단일 슬라이드만 재생성
+node scripts/html-carousel-gen.js --topic my-topic --only 4
+
+# 품질 검증 (9/9 PASS 확인)
+node scripts/quality-check.js --dir output/my-topic
 ```
+
+출력: `output/my-topic/slide-01.png` ~ `slide-09.png`
+
+## 의존성
+
+- Node.js ≥ 20
+- Puppeteer (npm install)
 
 ## 라이선스
 

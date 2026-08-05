@@ -1,0 +1,17 @@
+{
+  "name": "lora-carousel",
+  "version": "0.1.0",
+  "description": "초록 테마 9장 카드뉴스 디자인 템플릿 + HTML/Puppeteer PNG 생성기",
+  "type": "module",
+  "scripts": {
+    "quality-check": "node scripts/quality-check.js",
+    "generate:html": "node scripts/html-carousel-gen.js"
+  },
+  "dependencies": {
+    "puppeteer": "^23.0.0"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT"
+}
