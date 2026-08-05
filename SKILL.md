@@ -1,36 +1,16 @@
 ---
-title: ai-study-carousel
-trigger: "AI 오픈 실습 스터디(유료 AI 구독자 대상) 홍보 카드뉴스/캐러셀 제작 요청"
+title: lora-carousel
+trigger: "초록 테마 9장 카드뉴스/캐러셀 디자인 템플릿 제작 요청"
 provenance:
   session: "2026-08-05 ai-study-promotion-carousels"
-  decision: "기존 instagram-carousel 빌더(HTML/Puppeteer, 1080×1350) 재사용. 메인 캐러셀 1개 + 각도별 3개(자기진단/실습케이스/완주) 총 4개 세트로 운영. 대상자는 AI 완전 입문자가 아닌 '유료 구독 중인데 미활용'으로 선명하게 한정. 핵심 컬러 초록(#1B8F5E) 고정."
+  decision: "기존 instagram-carousel 빌더(HTML/Puppeteer, 1080×1350) 재사용. 특정 홍보 문구를 제거하고 범용 디자인 템플릿 4세트로 일반화해 공개. 핵심 컬러 초록(#1B8F5E) 고정."
 created: 2026-08-05
 updated: 2026-08-05
-links:
-  - "[[skills/ui/instagram-carousel]]"
-  - "[[skills/content/cardnews-automation]]"
 ---
 
-# AI 스터디 홍보 캐러셀
+# Lora Carousel
 
-**AI 오픈 실습 스터디** 홍보용 카드뉴스/캐러셀 제작 스킬. 동일 스터디를 여러 각도로 확장한 4개 세트 구조.
-
-## 대상자 정의 (SSOT)
-
-**대상:** ChatGPT, Claude, Gemini, Perplexity, Notion AI 등 AI 서비스 **하나 이상을 유료로 구독 중이지만 제대로 활용하지 못하는 사람**.
-
-- 이 스터디는 "AI 완전 입문자"용이 아님 → 입문자는 입문 강의로 안내
-- 핵심 고통: 검색/질문 수준에서 끝남, PDF·문서·이미지·폴더·노션 자료 처리에서 막힘, 에이전트/자동화 세팅 어려움, 강의보다 자기 작업 직접 해결 선호
-
-## 포지셔닝 한 줄
-
-> AI 유료 구독은 하고 있지만, 내 일에 제대로 못 붙이고 있는 분들을 위한 4시간 오픈 실습 스터디.
-
-## 핵심 문구
-
-- "이 스터디는 AI를 처음 배우는 입문 강의가 아닙니다."
-- "회당 5만원은 집중을 위한 최소한의 **신뢰비**입니다." (약속금 금지 — 2026-08-05 확정)
-- "혼자 하면 계속 미뤄지는 작업을 이번에는 자리 잡고 같이 끝내보세요."
+초록(`#1B8F5E`) 테마 카드뉴스/캐러셀 **디자인 템플릿** 세트. 콘텐츠 문구가 비워져 있어 어떤 주제에도 재사용 가능.
 
 ## 디자인 DNA
 
@@ -43,54 +23,68 @@ links:
 | 폰트 | Pretendard Variable |
 | 캔버스 | 1080×1350 (4:5) |
 
-레이아웃 규칙은 `[[skills/ui/instagram-carousel]]`의 폰트 스케일·9슬라이드 구조·금칙어를 그대로 따른다. (액센트만 초록으로 치환)
+## 레이아웃 규칙
 
-## 4개 세트 구조
+- **2단 금지.** 전부 1단 세로
+- **한 슬라이드 = 한 메시지**
+- **여백 충분히.** 상단/하단 100px 이상, 좌우 100px
+- **액센트는 슬라이드당 1곳** (#1B8F5E)
+- **재사용 블록:** 강조 박스(border-left 8px #1B8F5E), 아이콘 원(64px), 언더라인 바(80×6px), CTA 박스
 
-같은 스터디를 다른 각도로 홍보. 세트별 메시지가 겹치지 않게 운영.
+### 폰트 스케일
 
-| 세트 | 각도 | 커버 후킹 | 특징 슬라이드 |
-|------|------|-----------|--------------|
-| **메인** | 포지셔닝 | "AI를 처음 배우는 입문 강의가 아닙니다" | 대상 대비, 약속금→신뢰비, CTA |
-| **자기진단** | 공감/자기점검 | "AI를 결제만 하고 검색만 하고 있지 않나요?" | 검색·질문 수준, 묻기→붙이기→만들기 3단계 |
-| **실습케이스** | 구체성 | "4시간 안에 이런 작업을 끝냅니다" | CASE 01 문서/02 자료/03 자동화 |
-| **완주** | 가치/신뢰비 | "혼자 하면 계속 미뤄지는 작업 이번엔 끝냅니다" | 미루는 이유, 5만원=신뢰비, 스터디 후 변화 |
+| 속성 | 값 |
+|------|-----|
+| Cover 헤드라인 | 100px, weight 800 |
+| 본문 헤드라인 | 64~76px, weight 700, line-height 1.4 |
+| 강조 박스 | 40~44px, weight 600 |
+| 목록 아이템 | 34~36px |
+| 캡션/보조 | 36px, rgba(0,0,0,0.4) |
+| 작은 라벨 | 28px, #1B8F5E |
+| CTA 박스 | 30px |
+| 좌우 패딩 | 100px |
 
-## 템플릿 (완성 HTML 소스)
+## 9슬라이드 구조
+
+| # | 역할 | 템플릿 |
+|:---:|:---|:---|
+| 1 | Cover | 라벨 + 헤드라인(2줄, 한 줄 초록) + 서브카피 |
+| 2 | Problem | "대부분의 XXX는..." 현실 문제 제기 |
+| 3 | Insight | 고객 말 인용 → 해석 뒤집기 |
+| 4 | 블로커/목록 | 1·2·3 항목 나열 |
+| 5 | 해법 제시 | 강조 박스로 핵심 해법 |
+| 6 | 진행 순서 | 1·2·3 순서 |
+| 7 | 대비 | 강조 vs 비교 (세로 쌓기) |
+| 8 | 가치 전달 | 강조 박스 |
+| 9 | CTA | 액션 유도 + 안내 박스 |
+
+## 템플릿
 
 ```
-~/.loragent/skills/content/ai-study-carousel/templates/
-├── AI-실습-스터디/slides/slide-01~09.html            # 메인
-├── AI-실습-스터디-자기진단/slides/slide-01~09.html
-├── AI-실습-스터디-실습케이스/slides/slide-01~09.html
-└── AI-실습-스터디-완주/slides/slide-01~09.html
+templates/
+├── AI-실습-스터디/            # 포지셔닝형 9장
+├── AI-실습-스터디-자기진단/    # 공감형 9장
+├── AI-실습-스터디-실습케이스/  # 케이스형 9장
+└── AI-실습-스터디-완주/       # 가치형 9장
 ```
 
-새 요청 시 템플릿을 복사해 문구만 수정하는 방식 권장 (초록 테마·레이아웃 보존).
+각 세트: `slide-01.html` ~ `slide-09.html`. 문구를 원하는 주제로 교체해 사용.
 
-## 생성 워크플로
+## PNG 생성
 
+빌더: [insta-carousel-builder](https://github.com/shdsjh123-cpu/insta-carousel-builder)
+
+```bash
+# templates/<세트>/ 복사 후 output/<topic>/slides/ 에 배치
+node scripts/html-carousel-gen.js --topic <topic>
+node scripts/html-carousel-gen.js --topic <topic> --only 4   # 단일 재생성
+node scripts/quality-check.js --dir output/<topic>           # 9/9 검증
 ```
-~/.loragent/insta-carousel-builder/
-└── output/A- 실습 - 스터디 마스터/
-    ├── AI-실습-스터디/            # PNG 9장 + slides/
-    ├── AI-실습-스터디-자기진단/
-    ├── AI-실습-스터디-실습케이스/  # (NFC 정규화 파일명 주의)
-    └── AI-실습-스터디-완주/
-```
-
-1. 세트별 폴더에 slide-01~09.html 작성 (템플릿 복사 또는 신규, 초록 테마 + 위 문구)
-2. PNG 생성: `node scripts/html-carousel-gen.js --topic <세트명>`
-3. 단일 수정: `node scripts/html-carousel-gen.js --topic <세트명> --only N`
-4. 검증: `node scripts/quality-check.js --dir output/<세트명>` → 9/9 PASS
-
-## 캡션 작성
-
-9장에 붙일 인스타 캡션 본문은 두 패턴 중 선택:
-- **짧고 강렬**: 포지셔닝 → 대상 → 신뢰비 → CTA (팔로우→댓글→DM)
-- **공감형**: 문제(이게 왜 안 되지?) → 대상 → 방법 → 신뢰비 → CTA
 
 ## Known Pitfalls
 
-- **글자 겹침**: 슬라이드에 케이스 박스 3개 + 하단 캡션 배치 시 `top`이 너무 낮으면 마지막 박스와 겹침. 내용물 총 높이를 계산하고 하단 캡션(`bottom:120~160px`)과 최소 90px 여유 확보. (CASE 박스 3개는 `top:480`부터, 폰트 34px, padding 28px 36px 권장)
-- "약속금" 단어 사용 금지 → 항상 "신뢰비"
+- **글자 겹침**: 박스 3개 + 하단 캡션 배치 시 내용물 총 높이를 계산하고 하단 캡션(`bottom:120~160px`)과 최소 90px 여유 확보. (CASE 박스 3개는 `top:480`부터, 폰트 34px, padding 28px 36px 권장)
+
+## 라이선스
+
+MIT
